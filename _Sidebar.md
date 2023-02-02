@@ -1,0 +1,2 @@
+From R89 per month, includes 1 hour free update per month!
+We want to make the best out of our talents. We put our best talents on the table so that they can prove themselves. We put out steps and regulation to make it easier for the clients. 
